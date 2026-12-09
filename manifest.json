@@ -4,13 +4,13 @@
       "arch": "x64",
       "dshVersion": "0.2.2-rc.5",
       "id": "dev-cc76d6937a0e722b",
-      "lastCommit": "4f41acf38975a62c6820992b1c5d9e666022cb43",
+      "lastCommit": "9c142af505ba5979f2180e6fe3cbc4cb8f5d757e",
       "lastResult": "no-changes",
-      "lastSyncAt": "2026-12-09T09:08:24.277Z",
+      "lastSyncAt": "2026-12-09T09:09:48.295Z",
       "name": "Uncia",
       "platform": "win32",
       "pluginVersion": "0.3.2",
-      "updatedAt": "2026-12-09T09:08:24.277Z"
+      "updatedAt": "2026-12-09T09:09:48.295Z"
     }
   ],
   "generator": {
@@ -23,5 +23,5 @@
     }
   },
   "schemaVersion": 2,
-  "updatedAt": "2026-12-09T09:08:24.277Z"
+  "updatedAt": "2026-12-09T09:09:48.295Z"
 }
