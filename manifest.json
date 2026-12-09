@@ -1,0 +1,27 @@
+{
+  "devices": [
+    {
+      "arch": "x64",
+      "dshVersion": "0.2.2-rc.5",
+      "id": "dev-cc76d6937a0e722b",
+      "lastCommit": null,
+      "lastResult": "ok",
+      "lastSyncAt": "2026-12-09T08:52:11.188Z",
+      "name": "Uncia",
+      "platform": "win32",
+      "pluginVersion": "0.3.2",
+      "updatedAt": "2026-12-09T08:52:11.188Z"
+    }
+  ],
+  "generator": {
+    "name": "dsh-plugins-git-sync",
+    "version": "0.3.2"
+  },
+  "profiles": {
+    "desktop": {
+      "pluginCount": 3
+    }
+  },
+  "schemaVersion": 2,
+  "updatedAt": "2026-12-09T08:52:11.188Z"
+}
