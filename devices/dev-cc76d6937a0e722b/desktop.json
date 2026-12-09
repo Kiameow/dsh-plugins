@@ -1,5 +1,5 @@
 {
-  "baseCommit": null,
+  "baseCommit": "645500dd9fea2ed63d041f61e9836637c0c6330d",
   "device": {
     "arch": "x64",
     "dshVersion": "0.2.2-rc.5",
@@ -19,7 +19,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-09T08:52:11.188Z",
+      "updatedAt": "2026-12-09T09:02:36.150Z",
       "updatedBy": "dev-cc76d6937a0e722b",
       "version": "1.1.1",
       "versionPolicy": "track"
@@ -34,7 +34,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-09T08:52:11.188Z",
+      "updatedAt": "2026-12-09T09:02:36.150Z",
       "updatedBy": "dev-cc76d6937a0e722b",
       "version": "1.0.2",
       "versionPolicy": "track"
@@ -49,9 +49,24 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-09T08:52:11.188Z",
+      "updatedAt": "2026-12-09T09:02:36.150Z",
       "updatedBy": "dev-cc76d6937a0e722b",
       "version": "0.3.2",
+      "versionPolicy": "track"
+    },
+    "dsh-tidewatch": {
+      "enabled": true,
+      "id": "dsh-tidewatch",
+      "installSpec": "dsh-tidewatch@1.0.6",
+      "origin": "npm",
+      "pinnedVersion": null,
+      "scope": {
+        "mode": "all"
+      },
+      "syncable": true,
+      "updatedAt": "2026-12-09T09:02:36.150Z",
+      "updatedBy": "dev-cc76d6937a0e722b",
+      "version": "1.0.6",
       "versionPolicy": "track"
     }
   },
@@ -63,14 +78,14 @@
       "files": 7,
       "hash": "865b40e83c0a06012d1718ebaeffcb0288a599799904afa3f7bdaa2519c3803d",
       "name": "docx-math-figures",
-      "updatedAt": "2026-12-09T08:52:11.188Z"
+      "updatedAt": "2026-12-09T09:02:36.150Z"
     }
   },
   "status": {
     "lastError": null,
     "lastResult": "ok",
-    "lastSyncAt": "2026-12-09T08:52:11.188Z",
+    "lastSyncAt": "2026-12-09T09:02:36.150Z",
     "pendingActivation": []
   },
-  "updatedAt": "2026-12-09T08:52:11.188Z"
+  "updatedAt": "2026-12-09T09:02:36.150Z"
 }

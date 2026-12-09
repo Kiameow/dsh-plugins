@@ -2,43 +2,27 @@
   "plugins": {
     "dsh-ding": {
       "builtIn": false,
-      "displayName": "dsh-ding",
       "enabled": true,
       "id": "dsh-ding",
       "installSpec": "dsh-ding@1.1.1",
       "name": "dsh-ding",
       "origin": "npm",
       "pathOnly": false,
-      "rows": [
-        {
-          "enabled": true,
-          "entryId": "include:dsh-ding",
-          "moduleName": "dsh-ding",
-          "rowId": "dsh-ding"
-        }
-      ],
+      "rows": [],
       "syncable": true,
-      "updatedAt": "2026-12-09T08:52:11.187Z",
+      "updatedAt": "2026-12-09T08:52:11.188Z",
       "updatedBy": "dev-cc76d6937a0e722b",
       "version": "1.1.1"
     },
     "dsh-free-search": {
       "builtIn": false,
-      "displayName": "dsh-free-search",
       "enabled": true,
       "id": "dsh-free-search",
       "installSpec": "dsh-free-search@1.0.2",
       "name": "dsh-free-search",
       "origin": "npm",
       "pathOnly": false,
-      "rows": [
-        {
-          "enabled": true,
-          "entryId": "include:web-search-free",
-          "moduleName": "dsh-free-search",
-          "rowId": "web-search-free"
-        }
-      ],
+      "rows": [],
       "syncable": true,
       "updatedAt": "2026-12-09T08:52:11.188Z",
       "updatedBy": "dev-cc76d6937a0e722b",
@@ -46,28 +30,42 @@
     },
     "dsh-global-system-prompt": {
       "builtIn": false,
-      "displayName": "dsh-global-system-prompt",
       "enabled": true,
       "id": "dsh-global-system-prompt",
       "installSpec": "dsh-global-system-prompt@0.3.2",
       "name": "dsh-global-system-prompt",
       "origin": "npm",
       "pathOnly": false,
-      "rows": [
-        {
-          "enabled": true,
-          "entryId": "include:global-prompt",
-          "moduleName": "dsh-global-system-prompt",
-          "rowId": "global-prompt"
-        }
-      ],
+      "rows": [],
       "syncable": true,
       "updatedAt": "2026-12-09T08:52:11.188Z",
       "updatedBy": "dev-cc76d6937a0e722b",
       "version": "0.3.2"
+    },
+    "dsh-tidewatch": {
+      "builtIn": false,
+      "displayName": "dsh-tidewatch",
+      "enabled": true,
+      "id": "dsh-tidewatch",
+      "installSpec": "dsh-tidewatch@1.0.6",
+      "name": "dsh-tidewatch",
+      "origin": "npm",
+      "pathOnly": false,
+      "rows": [
+        {
+          "enabled": true,
+          "entryId": "include:tidewatch",
+          "moduleName": "dsh-tidewatch",
+          "rowId": "tidewatch"
+        }
+      ],
+      "syncable": true,
+      "updatedAt": "2026-12-09T09:02:36.150Z",
+      "updatedBy": "dev-cc76d6937a0e722b",
+      "version": "1.0.6"
     }
   },
   "profile": "desktop",
   "schemaVersion": 1,
-  "updatedAt": "2026-12-09T08:52:11.188Z"
+  "updatedAt": "2026-12-09T09:02:36.150Z"
 }
