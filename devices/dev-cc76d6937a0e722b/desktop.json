@@ -1,5 +1,5 @@
 {
-  "baseCommit": "bf0e2aa7e85d4a9276c546322aa94d88ac747eae",
+  "baseCommit": "4f41acf38975a62c6820992b1c5d9e666022cb43",
   "device": {
     "arch": "x64",
     "dshVersion": "0.2.2-rc.5",
@@ -19,7 +19,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-09T09:06:56.449Z",
+      "updatedAt": "2026-12-09T09:08:24.277Z",
       "updatedBy": "dev-cc76d6937a0e722b",
       "version": "1.1.1",
       "versionPolicy": "track"
@@ -34,7 +34,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-09T09:06:56.449Z",
+      "updatedAt": "2026-12-09T09:08:24.277Z",
       "updatedBy": "dev-cc76d6937a0e722b",
       "version": "1.0.2",
       "versionPolicy": "track"
@@ -49,7 +49,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-09T09:06:56.449Z",
+      "updatedAt": "2026-12-09T09:08:24.277Z",
       "updatedBy": "dev-cc76d6937a0e722b",
       "version": "0.3.2",
       "versionPolicy": "track"
@@ -64,7 +64,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-09T09:06:56.449Z",
+      "updatedAt": "2026-12-09T09:08:24.277Z",
       "updatedBy": "dev-cc76d6937a0e722b",
       "version": "0.1.0",
       "versionPolicy": "track"
@@ -79,7 +79,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-09T09:06:56.449Z",
+      "updatedAt": "2026-12-09T09:08:24.277Z",
       "updatedBy": "dev-cc76d6937a0e722b",
       "version": "1.0.6",
       "versionPolicy": "track"
@@ -93,14 +93,14 @@
       "files": 7,
       "hash": "865b40e83c0a06012d1718ebaeffcb0288a599799904afa3f7bdaa2519c3803d",
       "name": "docx-math-figures",
-      "updatedAt": "2026-12-09T09:06:56.449Z"
+      "updatedAt": "2026-12-09T09:08:24.277Z"
     }
   },
   "status": {
     "lastError": null,
-    "lastResult": "ok",
-    "lastSyncAt": "2026-12-09T09:06:56.449Z",
+    "lastResult": "no-changes",
+    "lastSyncAt": "2026-12-09T09:08:24.277Z",
     "pendingActivation": []
   },
-  "updatedAt": "2026-12-09T09:06:56.449Z"
+  "updatedAt": "2026-12-09T09:08:24.277Z"
 }
