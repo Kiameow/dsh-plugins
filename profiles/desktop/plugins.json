@@ -10,7 +10,7 @@
       "pathOnly": false,
       "rows": [],
       "syncable": true,
-      "updatedAt": "2026-12-09T08:52:11.188Z",
+      "updatedAt": "2026-12-09T09:02:36.150Z",
       "updatedBy": "dev-cc76d6937a0e722b",
       "version": "1.1.1"
     },
@@ -24,7 +24,7 @@
       "pathOnly": false,
       "rows": [],
       "syncable": true,
-      "updatedAt": "2026-12-09T08:52:11.188Z",
+      "updatedAt": "2026-12-09T09:02:36.150Z",
       "updatedBy": "dev-cc76d6937a0e722b",
       "version": "1.0.2"
     },
@@ -38,27 +38,41 @@
       "pathOnly": false,
       "rows": [],
       "syncable": true,
-      "updatedAt": "2026-12-09T08:52:11.188Z",
+      "updatedAt": "2026-12-09T09:02:36.150Z",
       "updatedBy": "dev-cc76d6937a0e722b",
       "version": "0.3.2"
     },
+    "dsh-plugin-addir": {
+      "builtIn": false,
+      "displayName": "Addir (Linked Directories)",
+      "enabled": true,
+      "id": "dsh-plugin-addir",
+      "installSpec": "dsh-plugin-addir@0.1.0",
+      "name": "dsh-plugin-addir",
+      "origin": "npm",
+      "pathOnly": false,
+      "rows": [
+        {
+          "enabled": true,
+          "entryId": "include:addir",
+          "moduleName": "dsh-plugin-addir",
+          "rowId": "addir"
+        }
+      ],
+      "syncable": true,
+      "updatedAt": "2026-12-09T09:06:56.449Z",
+      "updatedBy": "dev-cc76d6937a0e722b",
+      "version": "0.1.0"
+    },
     "dsh-tidewatch": {
       "builtIn": false,
-      "displayName": "dsh-tidewatch",
       "enabled": true,
       "id": "dsh-tidewatch",
       "installSpec": "dsh-tidewatch@1.0.6",
       "name": "dsh-tidewatch",
       "origin": "npm",
       "pathOnly": false,
-      "rows": [
-        {
-          "enabled": true,
-          "entryId": "include:tidewatch",
-          "moduleName": "dsh-tidewatch",
-          "rowId": "tidewatch"
-        }
-      ],
+      "rows": [],
       "syncable": true,
       "updatedAt": "2026-12-09T09:02:36.150Z",
       "updatedBy": "dev-cc76d6937a0e722b",
@@ -67,5 +81,5 @@
   },
   "profile": "desktop",
   "schemaVersion": 1,
-  "updatedAt": "2026-12-09T09:02:36.150Z"
+  "updatedAt": "2026-12-09T09:06:56.449Z"
 }
